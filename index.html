@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de QRCode</title>
+</head>
+
+<body>
+
+<h1>Gerador de QR Code</h1>
+
+<p>
+Digite o conteúdo do QR Code.
+</p>
+
+<input
+    id="qrcode_content"
+    type="text"
+    placeholder="Digite o conteúdo">
+
+<input
+    id="qrcode_name"
+    type="text"
+    placeholder="Nome do arquivo">
+
+<select id="logo-selector">
+    <option value="undefined">Sem Logo</option>
+    <option value="default">Com Logo</option>
+</select>
+
+<button id="generate-btn">
+    Gerar QR Code
+</button>
+
+<div id="qrcode"></div>
+
+<div id="download-container">
+    <button id="download-svg-btn" style="display: none;">
+        Baixar SVG
+    </button>
+    <button id="download-png-btn" style="display: none;">
+        Baixar PNG
+    </button>
+</div>
+</div>
+<script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
